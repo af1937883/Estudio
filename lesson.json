@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "airport-a1",
+  "title": "At the Airport",
+  "level": "A1",
+  "aid": "yes",
+  "modules": [
+    "flash",
+    "match",
+    "spell",
+    "listen",
+    "build",
+    "read",
+    "speak",
+    "quiz"
+  ],
+  "source": "passport | جواز سفر | Here is my passport.\nticket | تذكرة | I have a ticket.\nluggage | أمتعة | I have two bags of luggage.\nboarding pass | بطاقة صعود الطائرة | Please show your boarding pass.\ndestination | وجهة | London is my destination.\ngate | بوابة | Go to gate five.\nflight | رحلة جوية | My flight is at nine.\nseat | مقعد | I have a window seat.",
+  "words": [
+    {
+      "word": "passport",
+      "meaning": "جواز سفر",
+      "example": "Here is my passport."
+    },
+    {
+      "word": "ticket",
+      "meaning": "تذكرة",
+      "example": "I have a ticket."
+    },
+    {
+      "word": "luggage",
+      "meaning": "أمتعة",
+      "example": "I have two bags of luggage."
+    },
+    {
+      "word": "boarding pass",
+      "meaning": "بطاقة صعود الطائرة",
+      "example": "Please show your boarding pass."
+    },
+    {
+      "word": "destination",
+      "meaning": "وجهة",
+      "example": "London is my destination."
+    },
+    {
+      "word": "gate",
+      "meaning": "بوابة",
+      "example": "Go to gate five."
+    },
+    {
+      "word": "flight",
+      "meaning": "رحلة جوية",
+      "example": "My flight is at nine."
+    },
+    {
+      "word": "seat",
+      "meaning": "مقعد",
+      "example": "I have a window seat."
+    }
+  ],
+  "passage": "Ahmed is at the airport. His flight is at nine. He shows his passport and boarding pass. He has two bags of luggage. His destination is London. He goes to gate five. He has a window seat.",
+  "roleTitle": "Airport check-in agent",
+  "fields": [
+    {
+      "label": "Passenger name",
+      "question": "Good morning! What is your name?",
+      "answer": "Ahmed Ali"
+    },
+    {
+      "label": "Destination",
+      "question": "Where are you going?",
+      "answer": "London"
+    },
+    {
+      "label": "Number of bags",
+      "question": "How many bags do you have?",
+      "answer": "2 | two"
+    }
+  ]
+}
